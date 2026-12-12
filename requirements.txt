@@ -1,0 +1,6 @@
+gradio
+langchain
+langchain-community
+langchain-chroma
+langchain-text-splitters
+pypdf
